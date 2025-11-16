@@ -1,0 +1,20 @@
+@layer utilities {
+  @keyframes bounceDrop {
+    0% {
+      transform: translateY(-200px) scale(1.1) rotate(-5deg);
+    }
+    60% {
+      transform: translateY(20px) scale(1);
+    }
+    80% {
+      transform: translateY(-10px);
+    }
+    100% {
+      transform: translateY(0);
+    }
+  }
+
+  .animate-bounceDrop {
+    animation: bounceDrop 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+  }
+}
